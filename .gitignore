@@ -1,4 +1,40 @@
 venv/
 .venv/
 **/__pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Downloaded image datasets are kept out of source control.
+data/downloads/
+data/images/**
+!data/images/
+!data/images/fruit_type/
+!data/images/fruit_type/.gitkeep
+
+# Large trained model artifacts should not be committed.
+*.keras
+*.h5
+*.hdf5
+*.weights
+*.ckpt
+*.ckpt.*
+models/saved_model/
+
+# Local prediction databases and temporary training outputs.
+*.db
+*.sqlite
+*.sqlite3
+data/prediction_history.sqlite3
+training/**/checkpoints/
+training/**/logs/
+training/**/tmp/
+training/**/*.log
+training/**/*.tmp
+training/**/*.temp
+results/**/*.tmp
+results/**/*.temp
+fruitsort_cnn_training.zip
+fruitsort_mobilenet_training.zip
+custom_cnn_results.zip
+mobilenet_results.zip

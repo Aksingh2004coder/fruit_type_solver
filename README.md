@@ -1,8 +1,8 @@
 # Fruit Type Sorter
 
-Fruit Type Sorter is an academic **supervised multiclass classification** project. It predicts one of four fruit classes from simple physical measurements and presents the models in a modern hybrid light-and-dark Streamlit dashboard.
+Fruit Type Sorter is an academic **supervised multiclass classification** project. It preserves the original numerical classifiers for four fruit classes and adds FruitSort AI 2.0 image recognition for ten fruit categories using trained Custom CNN and MobileNetV2 models.
 
-The application compares Gaussian Naive Bayes, Decision Tree, and Artificial Neural Network (ANN) classifiers. This project is an educational demonstration, not a production grading or food-safety system.
+The hybrid light-and-dark Streamlit dashboard compares Gaussian Naive Bayes, Decision Tree, and Artificial Neural Network (ANN) classifiers, and supports trained image classification with Grad-CAM visual explanations. This project is an educational demonstration, not a production grading or food-safety system.
 
 ## Dataset
 
@@ -63,15 +63,24 @@ The following are actual results from `model.py` and [RESULTS.md](./RESULTS.md),
 
 On this split, Decision Tree and ANN tie for the highest testing accuracy. These results are based on only 15 held-out samples and should be interpreted with that limitation in mind.
 
+The original holdout evaluation remains unchanged. A separate five-fold stratified evaluation of these same three numerical models, including fold scores and feature-importance limitations, is available in [NUMERICAL_EVALUATION.md](./results/numerical/NUMERICAL_EVALUATION.md). Fold-local pipelines fit imputation and ANN scaling only on each training fold.
+
 ## Application Features
 
 - Dynamic fruit classification from mass, width, height, and color score.
 - Three algorithm options using the common prediction function.
 - Predicted fruit name, fruit emoji, and estimated prediction probability.
 - Model comparison dashboard with accuracy cards, a metric table, and an accuracy chart.
+- Five-fold numerical cross-validation analytics with fold scores, macro metrics, and feature importance; these results are separate from the image-model evaluation.
 - Three labeled confusion matrices with a consistent class order.
 - Visual ANN architecture diagram showing input, hidden, and output layers.
 - Dataset view with fruit distribution, original rows, and feature statistics.
+- Image recognition from uploaded or camera-captured JPG, JPEG, and PNG images, using the trained Custom CNN or MobileNetV2.
+- Top-three and full class scores, optional comparison mode, and on-demand Grad-CAM heatmaps and downloadable overlays.
+- Grad-CAM visualizations show spatial features associated with the selected class score; they are not complete causal explanations.
+- Batch image classification with per-file errors, category counts, timings, and downloadable CSV results.
+- SQLite prediction history for numerical, image, and batch predictions, with date/model/fruit filters and CSV export.
+- Seven-section dashboard navigation with an overview of actual dataset counts, saved test benchmarks, available models, and prediction history.
 - Responsive hybrid light-and-dark frontend with a light page, dark navy sidebar and header, and white content cards.
 - Input bounds and validation for positive physical measurements and a color score from 0 to 1.
 
@@ -94,6 +103,10 @@ flowchart TD
     G --> J
     I --> K[Model comparison dashboard]
     B --> L[Dataset tab and visualizations]
+    M[Prepared Fruits-360 image partitions] --> N[RGB resize and model-specific preprocessing]
+    N --> O[Trained Custom CNN and MobileNetV2]
+    O --> P[Image predictions and Grad-CAM explanations]
+    P --> J
 ```
 
 ## Installation and Execution
@@ -129,9 +142,24 @@ Fruit-Type-Sorter/
 ├── .streamlit/
 │   └── config.toml
 ├── data/
-│   └── fruit_data_with_colors.txt
+│   ├── fruit_data_with_colors.txt
+│   └── images/                    # Prepared train/validation/test image partitions
 ├── app.py
 ├── model.py
+├── models/
+│   ├── class_mapping.json
+│   ├── custom_cnn_best.keras
+│   └── mobilenet_best.keras
+├── modules/
+│   ├── batch_prediction.py
+│   ├── explainability.py
+│   ├── history.py
+│   ├── image_classifier.py
+│   └── image_preprocessing.py
+├── results/
+│   ├── gradcam/                   # Genuine sample overlays and heatmaps
+│   └── numerical/                 # Numeric cross-validation metrics and plots
+├── training/
 ├── styles.css
 ├── requirements.txt
 ├── README.md
@@ -148,7 +176,8 @@ Fruit-Type-Sorter/
 - Decision Tree and ANN both achieve 100% training accuracy on this split, while each misclassifies one test sample; their generalization should not be inferred from this small evaluation alone.
 - The ANN reaches its maximum iteration count without convergence.
 - Prediction probabilities are model estimates, not calibrated confidence guarantees.
-- The application classifies only the four labels in this dataset. It does not identify fruit from images or classify other fruit types.
+- The numerical classifiers use only the four labels in the original 59-row dataset. The image models support only the ten categories in `models/class_mapping.json`; neither model is an unknown-fruit detector.
+- Fruits-360 image files do not provide specimen IDs. The partition documentation notes that specimen-level independence cannot be proven, so benchmark results do not establish real-world generalization.
 - The color score is used as provided by the dataset and is not measured by the application.
 
 ## Future Scope

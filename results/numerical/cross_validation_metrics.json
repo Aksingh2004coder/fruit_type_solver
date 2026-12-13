@@ -1,0 +1,261 @@
+{
+  "metadata": {
+    "dataset_path": "C:\\Users\\ask4s\\Fruit-Type-Sorter\\data\\fruit_data_with_colors.txt",
+    "sample_count": 59,
+    "class_counts": {
+      "apple": 19,
+      "lemon": 16,
+      "mandarin": 5,
+      "orange": 19
+    },
+    "class_labels": [
+      "apple",
+      "lemon",
+      "mandarin",
+      "orange"
+    ],
+    "feature_columns": [
+      "mass",
+      "width",
+      "height",
+      "color_score"
+    ],
+    "fold_count": 5,
+    "random_state": 42,
+    "permutation_repeats": 10,
+    "folds_shuffled": true,
+    "same_folds_for_all_models": true,
+    "imputation_and_scaling_fit_within_each_training_fold": true,
+    "accuracy_standard_deviation_ddof": 0,
+    "original_holdout_results_preserved": true
+  },
+  "models": {
+    "Gaussian Naive Bayes": {
+      "folds": [
+        {
+          "fold": 1,
+          "training_accuracy": 0.851063829787234,
+          "validation_accuracy": 0.8333333333333334,
+          "macro_precision": 0.9166666666666666,
+          "macro_recall": 0.875,
+          "macro_f1": 0.8666666666666666
+        },
+        {
+          "fold": 2,
+          "training_accuracy": 0.8085106382978723,
+          "validation_accuracy": 0.9166666666666666,
+          "macro_precision": 0.9375,
+          "macro_recall": 0.9375,
+          "macro_f1": 0.9285714285714286
+        },
+        {
+          "fold": 3,
+          "training_accuracy": 0.851063829787234,
+          "validation_accuracy": 0.8333333333333334,
+          "macro_precision": 0.9166666666666666,
+          "macro_recall": 0.875,
+          "macro_f1": 0.8666666666666666
+        },
+        {
+          "fold": 4,
+          "training_accuracy": 0.8297872340425532,
+          "validation_accuracy": 0.9166666666666666,
+          "macro_precision": 0.95,
+          "macro_recall": 0.9166666666666666,
+          "macro_f1": 0.9222222222222223
+        },
+        {
+          "fold": 5,
+          "training_accuracy": 0.8541666666666666,
+          "validation_accuracy": 0.7272727272727273,
+          "macro_precision": 0.875,
+          "macro_recall": 0.8125,
+          "macro_f1": 0.7666666666666666
+        }
+      ],
+      "mean_accuracy": 0.8454545454545455,
+      "standard_deviation_accuracy": 0.0698614659599909,
+      "mean_training_accuracy": 0.8389184397163121,
+      "mean_validation_accuracy": 0.8454545454545455,
+      "mean_macro_precision": 0.9191666666666667,
+      "mean_macro_recall": 0.8833333333333332,
+      "mean_macro_f1": 0.8701587301587301,
+      "feature_importance": {
+        "mass": {
+          "mean": 0.12757575757575756,
+          "standard_deviation": 0.0463982837464805,
+          "method": "Validation-fold permutation importance (accuracy decrease)"
+        },
+        "width": {
+          "mean": 0.11303030303030304,
+          "standard_deviation": 0.024870647913555394,
+          "method": "Validation-fold permutation importance (accuracy decrease)"
+        },
+        "height": {
+          "mean": 0.15969696969696973,
+          "standard_deviation": 0.043807010604982925,
+          "method": "Validation-fold permutation importance (accuracy decrease)"
+        },
+        "color_score": {
+          "mean": 0.28393939393939394,
+          "standard_deviation": 0.031122997204713284,
+          "method": "Validation-fold permutation importance (accuracy decrease)"
+        }
+      },
+      "convergence_warnings": []
+    },
+    "Decision Tree": {
+      "folds": [
+        {
+          "fold": 1,
+          "training_accuracy": 0.9787234042553191,
+          "validation_accuracy": 1.0,
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0
+        },
+        {
+          "fold": 2,
+          "training_accuracy": 0.9787234042553191,
+          "validation_accuracy": 0.75,
+          "macro_precision": 0.8375,
+          "macro_recall": 0.7916666666666666,
+          "macro_f1": 0.8041666666666667
+        },
+        {
+          "fold": 3,
+          "training_accuracy": 0.9787234042553191,
+          "validation_accuracy": 0.9166666666666666,
+          "macro_precision": 0.95,
+          "macro_recall": 0.9375,
+          "macro_f1": 0.9365079365079365
+        },
+        {
+          "fold": 4,
+          "training_accuracy": 0.9787234042553191,
+          "validation_accuracy": 0.5833333333333334,
+          "macro_precision": 0.7083333333333334,
+          "macro_recall": 0.6875,
+          "macro_f1": 0.5583333333333333
+        },
+        {
+          "fold": 5,
+          "training_accuracy": 0.9791666666666666,
+          "validation_accuracy": 0.8181818181818182,
+          "macro_precision": 0.7916666666666666,
+          "macro_recall": 0.8333333333333333,
+          "macro_f1": 0.7833333333333333
+        }
+      ],
+      "mean_accuracy": 0.8136363636363637,
+      "standard_deviation_accuracy": 0.14314774325977794,
+      "mean_training_accuracy": 0.9788120567375886,
+      "mean_validation_accuracy": 0.8136363636363637,
+      "mean_macro_precision": 0.8574999999999999,
+      "mean_macro_recall": 0.85,
+      "mean_macro_f1": 0.816468253968254,
+      "feature_importance": {
+        "mass": {
+          "mean": 0.09387745519843498,
+          "standard_deviation": 0.07781095798994189,
+          "method": "Built-in Gini feature_importances_"
+        },
+        "width": {
+          "mean": 0.2671760328808662,
+          "standard_deviation": 0.13317170913240198,
+          "method": "Built-in Gini feature_importances_"
+        },
+        "height": {
+          "mean": 0.20970316308163542,
+          "standard_deviation": 0.09687199429028866,
+          "method": "Built-in Gini feature_importances_"
+        },
+        "color_score": {
+          "mean": 0.42924334883906334,
+          "standard_deviation": 0.22975550347934498,
+          "method": "Built-in Gini feature_importances_"
+        }
+      },
+      "convergence_warnings": []
+    },
+    "Artificial Neural Network (ANN)": {
+      "folds": [
+        {
+          "fold": 1,
+          "training_accuracy": 0.9787234042553191,
+          "validation_accuracy": 1.0,
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0
+        },
+        {
+          "fold": 2,
+          "training_accuracy": 1.0,
+          "validation_accuracy": 0.8333333333333334,
+          "macro_precision": 0.8875,
+          "macro_recall": 0.875,
+          "macro_f1": 0.8531746031746031
+        },
+        {
+          "fold": 3,
+          "training_accuracy": 0.9787234042553191,
+          "validation_accuracy": 0.9166666666666666,
+          "macro_precision": 0.95,
+          "macro_recall": 0.9375,
+          "macro_f1": 0.9365079365079365
+        },
+        {
+          "fold": 4,
+          "training_accuracy": 1.0,
+          "validation_accuracy": 1.0,
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0
+        },
+        {
+          "fold": 5,
+          "training_accuracy": 1.0,
+          "validation_accuracy": 0.9090909090909091,
+          "macro_precision": 0.95,
+          "macro_recall": 0.9166666666666666,
+          "macro_f1": 0.9222222222222222
+        }
+      ],
+      "mean_accuracy": 0.9318181818181819,
+      "standard_deviation_accuracy": 0.06283770107069006,
+      "mean_training_accuracy": 0.9914893617021276,
+      "mean_validation_accuracy": 0.9318181818181819,
+      "mean_macro_precision": 0.9574999999999999,
+      "mean_macro_recall": 0.9458333333333334,
+      "mean_macro_f1": 0.9423809523809524,
+      "feature_importance": {
+        "mass": {
+          "mean": 0.08575757575757577,
+          "standard_deviation": 0.0773015394888497,
+          "method": "Validation-fold permutation importance (accuracy decrease)"
+        },
+        "width": {
+          "mean": 0.33015151515151514,
+          "standard_deviation": 0.05611667957349628,
+          "method": "Validation-fold permutation importance (accuracy decrease)"
+        },
+        "height": {
+          "mean": 0.2642424242424243,
+          "standard_deviation": 0.035686241120717464,
+          "method": "Validation-fold permutation importance (accuracy decrease)"
+        },
+        "color_score": {
+          "mean": 0.2353030303030303,
+          "standard_deviation": 0.06258621234844686,
+          "method": "Validation-fold permutation importance (accuracy decrease)"
+        }
+      },
+      "convergence_warnings": [
+        "Fold 1: Stochastic Optimizer: Maximum iterations (2000) reached and the optimization hasn't converged yet.",
+        "Fold 2: Stochastic Optimizer: Maximum iterations (2000) reached and the optimization hasn't converged yet.",
+        "Fold 4: Stochastic Optimizer: Maximum iterations (2000) reached and the optimization hasn't converged yet.",
+        "Fold 5: Stochastic Optimizer: Maximum iterations (2000) reached and the optimization hasn't converged yet."
+      ]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "evaluation_split": "test",
+  "test_image_count": 2000,
+  "loss": 0.04719405248761177,
+  "accuracy": 0.991,
+  "macro_precision": 0.9915343113075992,
+  "macro_recall": 0.991,
+  "macro_f1": 0.9910608654710785
+}

@@ -706,3 +706,314 @@ div[data-testid="stDataFrame"] {
 		transform: rotate(90deg);
 	}
 }
+
+/* FruitSort AI 2.0 workspace styling */
+:root {
+	--navy: #101b32;
+	--navy-secondary: #182743;
+	--page: #f5f7fb;
+	--white: #ffffff;
+	--green: #147d78;
+	--text: #152238;
+	--muted: #64748b;
+	--border: #e2e8f0;
+	--blue: #416b9a;
+	--model-green: #14877d;
+	--violet: #7c6bb1;
+}
+
+html,
+body,
+[data-testid="stAppViewContainer"] {
+	background: var(--page);
+	color: var(--text);
+	font-family: Inter, "Segoe UI", sans-serif;
+}
+
+main .block-container {
+	max-width: 1520px;
+	padding: 1.65rem clamp(1rem, 3vw, 2.75rem) 3.5rem;
+}
+
+[data-testid="stSidebar"] {
+	min-width: 17rem;
+	max-width: 17rem;
+}
+
+section[data-testid="stSidebar"],
+section[data-testid="stSidebar"] > div:first-child {
+	background: var(--navy);
+}
+
+section[data-testid="stSidebar"] {
+	border-right: 1px solid #25334b;
+}
+
+.sidebar-brand {
+	margin: 0.3rem 0 0.8rem;
+}
+
+.sidebar-brand-icon {
+	width: 2.55rem;
+	height: 2.55rem;
+	border-radius: 0.7rem;
+	background: #1d2c47;
+	color: #d7e8f2;
+	font-size: 0.92rem;
+	font-weight: 750;
+	letter-spacing: 0.04em;
+}
+
+.sidebar-brand small {
+	color: #9eacc2;
+}
+
+section[data-testid="stSidebar"] [data-testid="stWidgetLabel"] p {
+	color: #aebbd0;
+	font-size: 0.7rem;
+	font-weight: 700;
+	letter-spacing: 0.09em;
+	text-transform: uppercase;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] {
+	gap: 0.28rem;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label {
+	min-height: 2.65rem;
+	margin: 0;
+	padding: 0.55rem 0.72rem;
+	border: 1px solid transparent;
+	border-radius: 0.6rem;
+	color: #d6deea;
+	font-size: 0.86rem;
+	font-weight: 550;
+	transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label:hover {
+	border-color: #30425f;
+	background: #172640;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label:has(input:checked) {
+	border-color: #355a69;
+	background: #20394a;
+	color: #ffffff;
+	font-weight: 680;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label > div:first-child {
+	display: none;
+}
+
+.hero {
+	margin-bottom: 1.8rem;
+	padding: 1.7rem clamp(1.2rem, 3vw, 2.25rem);
+	border: 1px solid #243651;
+	border-radius: 1rem;
+	background: var(--navy);
+	box-shadow: 0 8px 20px rgb(15 23 42 / 9%);
+}
+
+.hero-eyebrow,
+.section-kicker {
+	color: #9bd1c7;
+	font-size: 0.68rem;
+	letter-spacing: 0.13em;
+}
+
+.hero h1 {
+	font-size: clamp(1.8rem, 3.2vw, 2.55rem);
+	font-weight: 720;
+	letter-spacing: -0.045em;
+}
+
+.hero-description {
+	max-width: 46rem;
+	color: #c1ccda;
+	font-size: 0.9rem;
+}
+
+.hero-badge {
+	border-color: #33445e;
+	background: #182743;
+	color: #d3dce8;
+	font-size: 0.74rem;
+}
+
+.hero-badge i {
+	padding: 0 0.25rem;
+}
+
+.section-heading {
+	margin: 0.35rem 0 1.35rem;
+}
+
+.section-heading h2 {
+	font-size: clamp(1.45rem, 2.4vw, 1.85rem);
+	font-weight: 720;
+	letter-spacing: -0.035em;
+}
+
+.section-heading p {
+	max-width: 52rem;
+	font-size: 0.87rem;
+	line-height: 1.6;
+}
+
+.section-kicker {
+	color: #147d78;
+}
+
+div[data-testid="stVerticalBlockBorderWrapper"] {
+	border-color: #e4e9f1;
+	border-radius: 0.9rem;
+	background: #ffffff;
+	box-shadow: 0 3px 12px rgb(20 35 58 / 4%);
+}
+
+[data-testid="stMetric"] {
+	min-height: 6rem;
+	padding: 0.9rem 1rem;
+	border-color: #e4e9f1;
+	border-radius: 0.8rem;
+	background: #ffffff;
+	box-shadow: 0 3px 12px rgb(20 35 58 / 3%);
+}
+
+[data-testid="stMetricLabel"] p {
+	color: #63718a;
+	font-size: 0.76rem;
+	font-weight: 620;
+}
+
+[data-testid="stMetricValue"] {
+	color: #16243b;
+	font-size: 1.55rem;
+	font-weight: 730;
+	letter-spacing: -0.04em;
+}
+
+div.stButton > button,
+div[data-testid="stDownloadButton"] > button {
+	min-height: 2.6rem;
+	border: 1px solid #cbd5e1;
+	border-radius: 0.65rem;
+	background: #ffffff;
+	color: #20324c;
+	font-weight: 630;
+	box-shadow: none;
+	transition: border-color 120ms ease, background-color 120ms ease;
+}
+
+div.stButton > button:hover,
+div[data-testid="stDownloadButton"] > button:hover {
+	border-color: #93aaa9;
+	background: #f3f8f8;
+	color: #102b38;
+}
+
+div.stButton > button[kind="primary"] {
+	border-color: #126e6a;
+	background: #126e6a;
+	box-shadow: none;
+}
+
+div.stButton > button[kind="primary"]:hover {
+	border-color: #0e5d5a;
+	background: #0e5d5a;
+	box-shadow: none;
+}
+
+div[data-testid="stDataFrame"] {
+	border-color: #e1e7ef;
+	border-radius: 0.7rem;
+	background: #ffffff;
+}
+
+[data-testid="stImage"] img {
+	border-radius: 0.7rem;
+}
+
+.card-heading-icon,
+.summary-icon {
+	background: #edf5f5;
+	color: #147d78;
+}
+
+.summary-card,
+.model-card {
+	border-color: #e4e9f1;
+	border-radius: 0.85rem;
+	box-shadow: 0 3px 12px rgb(20 35 58 / 3%);
+}
+
+.model-card {
+	border-top-width: 3px;
+}
+
+.result-panel,
+.insight-card {
+	border-color: #293d59;
+	border-radius: 0.9rem;
+	background: #13213a;
+	box-shadow: none;
+}
+
+.result-topline,
+.insight-label {
+	color: #a3d8cd;
+}
+
+.category-list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	margin: 0.55rem 0 1.5rem;
+}
+
+.category-chip {
+	padding: 0.42rem 0.72rem;
+	border: 1px solid #dce5eb;
+	border-radius: 999px;
+	background: #ffffff;
+	color: #34445d;
+	font-size: 0.78rem;
+	font-weight: 580;
+}
+
+div[data-testid="stHorizontalBlock"] {
+	gap: clamp(0.65rem, 1.5vw, 1.2rem);
+}
+
+@media (max-width: 900px) {
+	[data-testid="stSidebar"] {
+		min-width: 14rem;
+		max-width: 14rem;
+	}
+
+	.hero {
+		padding: 1.4rem;
+	}
+}
+
+@media (max-width: 600px) {
+	[data-testid="stSidebar"] {
+		min-width: 0;
+		max-width: 100%;
+	}
+
+	main .block-container {
+		padding: 0.9rem 0.8rem 2rem;
+	}
+
+	.hero {
+		padding: 1.15rem;
+	}
+
+	.hero-badge {
+		white-space: normal;
+	}
+}

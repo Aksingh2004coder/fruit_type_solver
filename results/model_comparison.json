@@ -1,0 +1,265 @@
+{
+  "dataset": "Fruits-360 100x100 prepared 10-class split",
+  "class_names": [
+    "Apple",
+    "Banana",
+    "Orange",
+    "Mango",
+    "Lemon",
+    "Grape",
+    "Strawberry",
+    "Pineapple",
+    "Pear",
+    "Kiwi"
+  ],
+  "partition_counts": {
+    "train": 5867,
+    "validation": 1464,
+    "test": 2000
+  },
+  "models": {
+    "custom_cnn": {
+      "label": "Custom CNN",
+      "test_metrics": {
+        "evaluation_split": "test",
+        "test_image_count": 2000,
+        "accuracy": 0.9825,
+        "macro_precision": 0.9831335209429263,
+        "macro_recall": 0.9825000000000002,
+        "macro_f1": 0.9823661155189445,
+        "loss": 0.07165464013814926
+      },
+      "per_class": {
+        "Apple": {
+          "precision": 0.9509803921568627,
+          "recall": 0.97,
+          "f1-score": 0.9603960396039604,
+          "support": 200.0
+        },
+        "Banana": {
+          "precision": 0.970873786407767,
+          "recall": 1.0,
+          "f1-score": 0.9852216748768473,
+          "support": 200.0
+        },
+        "Orange": {
+          "precision": 0.9950248756218906,
+          "recall": 1.0,
+          "f1-score": 0.9975062344139651,
+          "support": 200.0
+        },
+        "Mango": {
+          "precision": 1.0,
+          "recall": 0.885,
+          "f1-score": 0.9389920424403183,
+          "support": 200.0
+        },
+        "Lemon": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 200.0
+        },
+        "Grape": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 200.0
+        },
+        "Strawberry": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 200.0
+        },
+        "Pineapple": {
+          "precision": 0.9950248756218906,
+          "recall": 1.0,
+          "f1-score": 0.9975062344139651,
+          "support": 200.0
+        },
+        "Pear": {
+          "precision": 0.919431279620853,
+          "recall": 0.97,
+          "f1-score": 0.9440389294403893,
+          "support": 200.0
+        },
+        "Kiwi": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 200.0
+        }
+      },
+      "training": {
+        "epochs_completed": 23,
+        "final_training_accuracy": 0.9814215302467346,
+        "final_validation_accuracy": 0.9890710115432739,
+        "final_training_loss": 0.05571090430021286,
+        "final_validation_loss": 0.027442220598459244,
+        "best_validation_accuracy": 0.9952185750007629,
+        "best_validation_accuracy_epoch": 18,
+        "best_validation_loss": 0.02198800817131996,
+        "best_validation_loss_epoch": 18
+      },
+      "parameters": {
+        "total": 111946,
+        "trainable": 111498,
+        "non_trainable": 448
+      },
+      "model_size_bytes": 1437881,
+      "model_size_mib": 1.3712701797485352,
+      "local_cpu_inference": {
+        "device": "/CPU:0",
+        "batch_size": 1,
+        "class_balanced_sample_images": 5,
+        "sample_classes": [
+          "Apple",
+          "Orange",
+          "Lemon",
+          "Strawberry",
+          "Pear"
+        ],
+        "warmup_runs_per_image": 3,
+        "timed_repetitions_per_image": 10,
+        "timed_inferences": 50,
+        "preprocessing_included": false,
+        "mean_ms": 1086.5293419983936,
+        "median_ms": 1084.5845000003465,
+        "p95_ms": 1174.4140099996002
+      }
+    },
+    "mobilenet_v2": {
+      "label": "MobileNetV2",
+      "test_metrics": {
+        "evaluation_split": "test",
+        "test_image_count": 2000,
+        "loss": 0.04719405248761177,
+        "accuracy": 0.991,
+        "macro_precision": 0.9915343113075992,
+        "macro_recall": 0.991,
+        "macro_f1": 0.9910608654710785
+      },
+      "per_class": {
+        "Apple": {
+          "precision": 0.9255813953488372,
+          "recall": 0.995,
+          "f1-score": 0.9590361445783132,
+          "support": 200.0
+        },
+        "Banana": {
+          "precision": 1.0,
+          "recall": 0.995,
+          "f1-score": 0.9974937343358395,
+          "support": 200.0
+        },
+        "Orange": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 200.0
+        },
+        "Mango": {
+          "precision": 1.0,
+          "recall": 0.975,
+          "f1-score": 0.9873417721518988,
+          "support": 200.0
+        },
+        "Lemon": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 200.0
+        },
+        "Grape": {
+          "precision": 0.9950248756218906,
+          "recall": 1.0,
+          "f1-score": 0.9975062344139651,
+          "support": 200.0
+        },
+        "Strawberry": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 200.0
+        },
+        "Pineapple": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 200.0
+        },
+        "Pear": {
+          "precision": 0.9947368421052631,
+          "recall": 0.945,
+          "f1-score": 0.9692307692307692,
+          "support": 200.0
+        },
+        "Kiwi": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 200.0
+        }
+      },
+      "training": {
+        "epochs_completed": 30,
+        "final_training_accuracy": 0.9977841973304749,
+        "final_validation_accuracy": 1.0,
+        "final_training_loss": 0.008699342608451843,
+        "final_validation_loss": 0.0014616951812058687,
+        "best_validation_accuracy": 1.0,
+        "best_validation_accuracy_epoch": 20,
+        "best_validation_loss": 0.000888532551471144,
+        "best_validation_loss_epoch": 25
+      },
+      "parameters": {
+        "total": 2423242,
+        "trainable": 1675978,
+        "non_trainable": 747264
+      },
+      "model_size_bytes": 23722111,
+      "model_size_mib": 22.623167991638184,
+      "local_cpu_inference": {
+        "device": "/CPU:0",
+        "batch_size": 1,
+        "class_balanced_sample_images": 5,
+        "sample_classes": [
+          "Apple",
+          "Orange",
+          "Lemon",
+          "Strawberry",
+          "Pear"
+        ],
+        "warmup_runs_per_image": 3,
+        "timed_repetitions_per_image": 10,
+        "timed_inferences": 50,
+        "preprocessing_included": false,
+        "mean_ms": 724.9198999995133,
+        "median_ms": 720.049449999351,
+        "p95_ms": 837.2729450056795
+      }
+    }
+  },
+  "comparison": {
+    "mobilenet_minus_custom_test_accuracy": 0.008499999999999952,
+    "mobilenet_minus_custom_macro_f1": 0.00869474995213404,
+    "mobilenet_model_size_ratio": 16.497965408820342,
+    "mobilenet_cpu_median_latency_ratio": 0.6638942839392606,
+    "recommended_default": "mobilenet_v2",
+    "recommendation_rationale": "MobileNetV2 has higher saved validation and official-test scores and was faster in this CPU benchmark; its 22.62 MiB model file is 16.5x larger, so the Custom CNN remains an option for storage-constrained deployments."
+  },
+  "benchmark_method": {
+    "device": "/CPU:0",
+    "batch_size": 1,
+    "sample": "Same five genuine training images selected from five classes: Apple, Orange, Lemon, Strawberry, Pear.",
+    "warmup_runs_per_image_per_model": 3,
+    "timed_repetitions_per_image_per_model": 10,
+    "timed_inferences_per_model": 50,
+    "preprocessing_included": false,
+    "synchronization": "Tensor outputs converted to NumPy before stopping timer."
+  },
+  "evaluation_caveat": "Saved official-test results are benchmark metrics, not proof of real-world generalization.",
+  "dataset_leakage_limitation": "The source lacks specimen IDs. Numeric filename grouping keeps known rotations together but cannot prove physical-specimen independence across adjacent indices/varieties or between official partitions.",
+  "softmax_caveat": "Softmax scores are not calibrated and do not guarantee prediction correctness."
+}
